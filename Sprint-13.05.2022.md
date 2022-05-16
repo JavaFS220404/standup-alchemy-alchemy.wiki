@@ -1,0 +1,2 @@
+# Kasia
+I really enjoyed writing this project. Unfortunately, I didn't have enough time to finish it. I have many problems connecting my project's backend with the front end. The most difficult for me were the servlets, so I think I will focus on learning how to implement them.
