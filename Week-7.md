@@ -3,3 +3,5 @@
 During this week I am planning to learn new things that we are going to discuss, also I wanted to start working on a new project.
 ## Paweł
 During this week we are starting a new project. Before the work gets more serious I will try do to some HTML/CSS exercises.
+## Jawdat
+this week I will learn things that I don't understand last week and also I want to see the new project to know how I can start with.
