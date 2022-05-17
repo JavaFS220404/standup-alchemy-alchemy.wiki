@@ -6,4 +6,5 @@ During this week we are starting a new project. Before the work gets more seriou
 ## Jawdat
 this week I will learn things that I don't understand last week and also I want to see the new project to know how I can start with.
 # 17.05.2022
-## Yesterday I was learning about threads, I was also trying to write some code on HackerRank. 
+## Kasia
+Yesterday I was learning about threads, I was also trying to write some code on HackerRank. 
