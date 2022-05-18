@@ -15,3 +15,5 @@ Yesterday we learned about threads and then we attempted 4 HR challenges.
 yesterday we did learn a new Framework recording to Databases it is a Hibernate we had a demo example about that and I in the afternoon set and learns the terminology about that and in the code how it is worked.
 ## Paweł
 Yesterday we spent all day learning the Hibernate framework. Today we will probably see the new projects, so I intend on spending some time to review the tech stack needed to complete it.
+## Kasia
+Yesterday I was learning about the easier way to connect database from SQL to java program (Hibernate framework). 
