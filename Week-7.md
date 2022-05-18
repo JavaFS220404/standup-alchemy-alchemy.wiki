@@ -8,3 +8,6 @@ this week I will learn things that I don't understand last week and also I want 
 # 17.05.2022
 ## Kasia
 Yesterday I was learning about threads, I was also trying to write some code on HackerRank. 
+# 18.05.2022
+## Jawdat
+yesterday we did learn a new Framework recording to Databases it is a Hibernate we had a demo example about that and I in the afternoon set and learns the terminology about that and in the code how it is worked.
